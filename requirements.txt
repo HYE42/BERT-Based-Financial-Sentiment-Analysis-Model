@@ -1,0 +1,14 @@
+# requirements.txt
+# PyTorch triplet (must match!)
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+
+# Hugging Face ecosystem
+transformers>=4.44
+safetensors>=0.4
+
+# Optional utilities
+nltk>=3.9
+numpy>=1.26
+pandas>=2.2

@@ -1,0 +1,9 @@
+sentence,logit,prediction,sentiment_score
+Shares in the spin-off of South African e-commerce group Naspers surged more than 25% in the first minutes of their market debut in Amsterdam on Wednesday.,[0.9457672  0.01899263 0.03524009],positive,0.9267746
+"Bob van Dijk, CEO of Naspers and Prosus Group poses at Amsterdam's stock exchange, as Prosus begins trading on the Euronext stock exchange in Amsterdam, Netherlands, September 11, 2019.",[0.02034104 0.01515861 0.96450037],neutral,0.0051824283
+"REUTERS/Piroschka van de Wouw
+Prosus comprises Naspers’ global empire of consumer internet assets, with the jewel in the crown a 31% stake in Chinese tech titan Tencent.",[0.0594444  0.00363453 0.9369211 ],neutral,0.05580987
+"There is ""way more demand than is even available, so that’s good,"" said the CEO of Euronext Amsterdam, Maurice van Tilburg.",[0.9297375  0.01381802 0.0564444 ],positive,0.9159195
+"""It’s going to be an interesting hour of trade after opening this morning.""",[0.6146215  0.01712021 0.36825827],positive,0.59750134
+"Euronext had given an indicative price of 58.70 euros per share for Prosus, implying a market value of 95.3 billion euros ($105 billion).",[0.04991231 0.00703177 0.9430559 ],neutral,0.04288055
+The shares jumped to 76 euros on opening and were trading at 75 euros at 0719 GMT.,[0.14475416 0.0077878  0.84745806],neutral,0.13696635

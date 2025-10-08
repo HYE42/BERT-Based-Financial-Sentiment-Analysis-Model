@@ -6,3 +6,6 @@ Fine-Tuning is performed in `finbert_training.ipynb` notebook with the Financial
 
 ## Results
 The fine-tuned model reached ~83% accuracy on out-of-sample financial sentiment classification (positive, negative, neutral). 
+
+## Example
+<img width="1230" height="489" alt="image" src="https://github.com/user-attachments/assets/4b392b73-5e56-48d5-b130-ee453710c6ef" />
